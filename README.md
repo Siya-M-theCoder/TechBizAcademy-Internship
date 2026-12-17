@@ -7,3 +7,10 @@ A hands-on 6-week offensive security internship: reconnaissance, web and network
 
 
 InternshipDoc1 :This is the first task we were given , we had to go to TryHackMe and go through the following rooms : pentestingfundamentals,offensivesecurityintroc101 and careersincyber.After learning we had to compile a report which contained CIA Triad + hacker types + 5 phases of ethical hacking on top of the knowledge learnt from TryHackMe.
+
+
+InternshipDoc2 :  It contains an ip address of this host ,difference between mac address and ip address , the different 
+layers of the OSI model, common ports , difference between the TCP and UDP and 
+lastly the activities from different rooms of  TRYHACKME . 
+
+
