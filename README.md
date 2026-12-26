@@ -20,4 +20,6 @@ InternshipDoc3: This report was written with the purpose of demonstrating how Li
 Kali virtual machine was installed. It contains rooms from try hack me which teaches 
 Linux fundamentals. It also included installing kali Linux machine and entering commands that are used to get tasks done in Linux environment. 
 
+InternshipDoc4: It includes 20 basic Linux commands and their outputs , there's also a room from Try Hack me which included learning more about Linux fundamentals.
+
 
