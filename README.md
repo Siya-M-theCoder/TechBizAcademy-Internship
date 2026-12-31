@@ -22,4 +22,10 @@ Linux fundamentals. It also included installing kali Linux machine and entering 
 
 InternshipDoc4: It includes 20 basic Linux commands and their outputs , there's also a room from Try Hack me which included learning more about Linux fundamentals.
 
+InternshipDoc5: Includes a  demonstration of  how network tool’s function 
+and knowing how to subnet. It also includes tryhack me rooms which provided 
+knowledge about what the DNS and HTTP protocols are about as they are covered in 
+detail.  
+
+
 
