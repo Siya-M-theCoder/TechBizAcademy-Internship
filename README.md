@@ -27,5 +27,7 @@ and knowing how to subnet. It also includes tryhack me rooms which provided
 knowledge about what the DNS and HTTP protocols are about as they are covered in 
 detail.  
 
+Internship6: This report includes  installing a metasploitable2 machine. This machine will be used as a victim machine against the kali virtual machine.
+
 
 
